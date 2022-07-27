@@ -1,1 +1,2 @@
-Welcome to the spotrix wiki!
+Welcome to the spotrix wiki! 🚀
+
